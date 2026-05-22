@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Sleek & Unbeatable</title>
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Interactive Cosmic/Aurora Backgrounds -->
+    <div class="stars-container"></div>
+    <div class="aurora-glow"></div>
+
+    <div class="game-container">
+        <!-- Main Game Card -->
+        <main class="game-card glass-card">
+            <!-- Header Branding -->
+            <header class="game-header">
+                <h1>Tic <span class="accent-text">Tac</span> Toe</h1>
+                <p class="subtitle">Sleek. Minimal. Intelligent.</p>
+            </header>
+
+            <!-- Mode Selector Switches -->
+            <section class="mode-selector">
+                <button id="mode-ai" class="mode-btn active">🤖 vs Computer</button>
+                <button id="mode-friend" class="mode-btn">👥 vs Friend</button>
+            </section>
+
+            <!-- Interactive Scoreboard -->
+            <section class="scoreboard">
+                <div class="score-card player-x">
+                    <span class="label">Player X</span>
+                    <span id="score-x" class="score">0</span>
+                </div>
+                <div class="score-card draws">
+                    <span class="label">Draws</span>
+                    <span id="score-draws" class="score">0</span>
+                </div>
+                <div class="score-card player-o">
+                    <span class="label">Player O</span>
+                    <span id="score-o" class="score">0</span>
+                </div>
+            </section>
+
+            <!-- Dynamic Turn/Status Indicator -->
+            <div class="status-banner">
+                <div class="status-badge player-x-turn" id="status-badge">
+                    <span class="badge-dot"></span>
+                    <span id="status-text">Your Turn (X)</span>
+                </div>
+            </div>
+
+            <!-- Board Grid -->
+            <div class="board-wrapper">
+                <div class="game-board" id="game-board">
+                    <!-- 9 board cells are generated dynamically by JS -->
+                </div>
+
+                <!-- Sleek Winner/Draw Game Over Overlay -->
+                <div class="winner-overlay" id="winner-overlay">
+                    <div class="overlay-content">
+                        <div class="winner-emoji" id="winner-emoji">🏆</div>
+                        <h2 id="winner-message">You Defeated AI!</h2>
+                        <button id="btn-play-again" class="play-again-btn">Play Another Round</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Control Actions -->
+            <footer class="game-footer">
+                <button id="btn-reset" class="reset-btn">🔄 Reset Board</button>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Core Game Controller -->
+    <script src="app.js"></script>
+</body>
+</html>
